@@ -1,4 +1,4 @@
-##Welcome to the Lab-1 wiki:
+Welcome to the Lab-1 wiki:
 
 BAE 305 Lab 1: Knowing Your Instruments
 
