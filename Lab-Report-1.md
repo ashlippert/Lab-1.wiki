@@ -64,16 +64,17 @@ circuit values**
 
    For this part of the experiment, we measured the resistance of four different resistors using a Digital Multimeter (DMM) and compared the results to the expected values based on the resistor color codes. We recorded the expected resistance, the acceptable tolerance range, and the measured resistance in a table. To ensure accuracy, we also measured the resistance of the test leads and subtracted this value from our readings. Any resistors that fell outside the expected range were noted.
 
-<div align="center">
-  <img src="IMG_1443.jpg" alt="Resistor Measurement" width="400">
-  <p><b>Figure 1:</b> Measurement of resistor value using DMM.</p>
+<div style="display: flex; justify-content: center; flex-direction: column; align-items: center;">
+<img src="https://github.com/user-attachments/assets/1027de0b-39d5-4d12-b2fc-1c2d7f414bce" alt "Resistor Measurement" width="400"/>
+<br>
+<figcaption style="font-size: 14px; text-align: center;"> Figure 1: Measurement of resistor using DMM. </figcaption>
 </div>
 
 3. **Capacitor Measurement**
 
    We used the DMM to measure the capacitance of four capacitors and compared the results to their expected values. For the electrolytic capacitor, we also tested whether polarity affected the readings. The measured values were recorded, and any deviations from the expected capacitance were analyzed.
 
-![Resistor Measurement](![IMG_1437](https://github.com/user-attachments/assets/0b6feaa2-6e94-4848-adba-2d07e0dae8ef))
+
 
 <div align="center">
   <img src="IMG_1441.jpg" alt="Resistor Measurement" width="400">
