@@ -64,21 +64,28 @@ circuit values**
 
    For this part of the experiment, we measured the resistance of four different resistors using a Digital Multimeter (DMM) and compared the results to the expected values based on the resistor color codes. We recorded the expected resistance, the acceptable tolerance range, and the measured resistance in a table. To ensure accuracy, we also measured the resistance of the test leads and subtracted this value from our readings. Any resistors that fell outside the expected range were noted.
 
-<div style="display: flex; justify-content: center; flex-direction: column; align-items: center;">
-<img src="https://github.com/user-attachments/assets/1027de0b-39d5-4d12-b2fc-1c2d7f414bce" alt "Resistor Measurement" width="400"/>
+<div align= "center">
+<img src="https://github.com/user-attachments/assets/f947f3a5-8202-4d05-9961-1041ed17587c" alt "Resistor Measurement" width="400"/>
 <br>
-<figcaption style="font-size: 14px; text-align: center;"> Figure 1: Measurement of resistor using DMM. </figcaption>
+<figcaption style="font-size: 16px; text-align: center;"> Figure 1: Measurement of a resistor using DMM. </figcaption>
 </div>
 
 3. **Capacitor Measurement**
 
    We used the DMM to measure the capacitance of four capacitors and compared the results to their expected values. For the electrolytic capacitor, we also tested whether polarity affected the readings. The measured values were recorded, and any deviations from the expected capacitance were analyzed.
 
+<div align= "center">
+<img src="https://github.com/user-attachments/assets/1027de0b-39d5-4d12-b2fc-1c2d7f414bce" alt "Ceramic Capacitor Measurement" width="400"/>
+<br>
+<figcaption style="font-size: 16px; text-align: center;"> Figure 2: Measurement of a ceramic capacitor using DMM. </figcaption>
+</div>
 
+<br>
 
-<div align="center">
-  <img src="IMG_1441.jpg" alt="Resistor Measurement" width="400">
-  <p><b>Figure 2:</b> Measurement of electrolytic resistor value using DMM.</p>
+<div align= "center">
+<img src="https://github.com/user-attachments/assets/ac44b8f7-661c-46c1-afc5-102d0d9874fe" alt "Catalytic Capacitor Measurement" width="400"/>
+<br>
+<figcaption style="font-size: 16px; text-align: center;"> Figure 3: Measurement of the catalytic capacitor using DMM. </figcaption>
 </div>
 
 
@@ -86,11 +93,11 @@ circuit values**
 
    To verify the accuracy of the power supply, we set it to different voltage levels (1.5V, 7.0V, and 12.0V) and measured the output using the DMM. We then compared the DMM readings with the voltage displayed on the power supply. Additionally, we measured the auxiliary outputs (3.3V and 5.0V) to ensure they were within the expected range.
 
-<div align="center">
-  <img src="IMG_1444.jpg" alt="Power Supply Measurement" width="400">
-  <p><b>Figure 3:</b> Measurement of DCPS voltage auxillary outputs.</p>
+<div align= "center">
+<img src="https://github.com/user-attachments/assets/d31be0cd-c05c-474c-9452-0813914860b2" alt "DMM DCPS" width="400"/>
+<br>
+<figcaption style="font-size: 16px; text-align: center;"> Figure 4: DMM Measurement of the DC power supply cables. </figcaption>
 </div>
-
 
 5. **Function Generator Output**
 
@@ -100,15 +107,21 @@ circuit values**
       - Utilizing the oscilloscope’s built-in measurement functions
       - Measuring the signal with the DMM
   
-<div align="center">
-  <img src="IMG_1445.jpg" alt="Function Generator" width="400">
-  <p><b>Figure 4:</b> Setup for 2 kHz sine wave generation on function generator.</p>
+<div align= "center">
+<img src="https://github.com/user-attachments/assets/5fd7793b-0a4e-43c1-b92d-63e8222c878f" alt "Sine Function Generator" width="400"/>
+<br>
+<figcaption style="font-size: 16px; text-align: center;"> Figure 5: Setup of the function generator to produce a 2kHz sine wave. </figcaption>
 </div>
 
-<div align="center">
-  <img src="IMG_1446.jpg" alt="Oscilloscope Output" width="400">
-  <p><b>Figure 5:</b> Sine wave output generated on oscilloscope from generated function.</p>
+<br>
+
+<div align= "center">
+<img src="https://github.com/user-attachments/assets/e5ee44c6-1f8f-4734-bd07-322de71cd1a1" alt "Oscilloscope Sine Wave" width="400"/>
+<br>
+<figcaption style="font-size: 16px; text-align: center;"> Figure 6: 2 kHz sine wave function shown on oscilloscope. </figcaption>
 </div>
+
+<br>
 
 **Objective 2: Learn how to use GitHub for collaboration and to post your report**
 
