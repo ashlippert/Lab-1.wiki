@@ -4,16 +4,16 @@
 
 **Date: February 3rd, 2025**
 
-## Introduction:
+## Introduction
    This lab introduces basic electronic test equipment, including a Digital Multimeter (DMM), an oscilloscope (O-scope), a Function Generator (F.G.), and a Direct Current Power Supply (DCPS). The goal was to understand how each tool works, practice obtaining accurate measurements, and obtain hands-on practice. During the lab, different electronic signals were created and measured using the equipment.
    Additionally, this lab provided instruction on how to use GitHub to write lab reports and the basics for navigating and understanding the GitHub interface.
 
-## Materials:
+## Materials
 1. Four different resistors (any value)
 2. Four different capacitors (any value, one must be catalytic)
 3. 10KΩ Resistor
 
-## Assembly Methods:
+## Assembly Methods
 
 **Objective 1: Use the above-listed lab equipment to measure and verify equipment, component, and
 circuit values**
@@ -48,14 +48,14 @@ circuit values**
 2. Add lab partners as collaborators for your lab report repository.
    
 
-## Test Equipment:
+## Test Equipment
 1. Fluke 87 V DMM
 2. Oscilloscope Tektronix TS2012
 3. Function Generator
 4. DC Power Supply
 5. Computer with internet access
    
-## Test Procedures:
+## Test Procedures
 
 **Objective 1: Use the above-listed lab equipment to measure and verify equipment, component, and
 circuit values**
@@ -125,7 +125,7 @@ circuit values**
 10. Upload our images to the repository, copy their links, and insert them into the file. Center and resize the images as necessary and make sure to add captions.
 12. Complete all necessary sections of the lab report and discussion questions, then ubmit the link to the lab report page on GitHub via Canvas.
 
-## Test Results:
+## Test Results
 | Resistance of DMM Cables (Ohms) |
 |---------------------------------|
 |          1.2                    |
@@ -169,7 +169,7 @@ circuit values**
 | Measurement Feature | Sinusoidal  | 2.202           | 20.20         |
 | DMM                 | Sinusoidal  | 2.2             | 7.16          |
 
-## Discussion:
+## Discussion
 
    The results demonstrate a good agreement between expected and measured values, with minor discrepancies which could be caused by measurement tolerances or equipment age and calibration. The capacitor measurements exhibited more variation, especially with smaller capacitance values, which is expected due to the DMM’s limitations in measuring low-capacitance components accurately.
 Additionally, variations in the function generator’s output readings suggest that different measurement techniques introduce slight uncertainties.
@@ -177,4 +177,4 @@ Additionally, variations in the function generator’s output readings suggest t
    The results reinforce the importance of verifying measurements with multiple methods and instruments to identify any inconsistencies and improve measurement accuracy. Understanding instrument tolerances and proper calibration procedures is essential for reliable data collection.
 
 
-## Conclusion:
+## Conclusion
