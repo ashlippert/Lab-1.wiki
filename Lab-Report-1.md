@@ -73,15 +73,13 @@ circuit values**
 
    We used the DMM to measure the capacitance of four capacitors and compared the results to their expected values. For the electrolytic capacitor, we also tested whether polarity affected the readings. The measured values were recorded, and any deviations from the expected capacitance were analyzed.
 
-<div align="center">
-  <img src="IMG_1437.jpg" alt="Capacitor Measurement" width="400">
-  <p><b>Figure 1:</b> Measurement of ceramic capacitor value using DMM.</p>
-</div>
+![Resistor Measurement](![IMG_1437](https://github.com/user-attachments/assets/0b6feaa2-6e94-4848-adba-2d07e0dae8ef))
 
 <div align="center">
   <img src="IMG_1441.jpg" alt="Resistor Measurement" width="400">
   <p><b>Figure 2:</b> Measurement of electrolytic resistor value using DMM.</p>
 </div>
+
 
 4. **Power Supply Check**
 
