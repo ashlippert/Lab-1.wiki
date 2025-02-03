@@ -5,7 +5,7 @@
 **Date: February 3rd, 2025**
 
 ## Introduction
-   This lab introduces basic electronic test equipment, including a Digital Multimeter (DMM), an oscilloscope (O-scope), a Function Generator (F.G.), and a Direct Current Power Supply (DCPS). The goal was to understand how each tool works, practice obtaining accurate measurements, and obtain hands-on practice. During the lab, different electronic signals were created and measured using the equipment.
+   This lab introduces basic electronic test equipment, including a Digital Multimeter (DMM), an oscilloscope, a function generator, and a Direct Current Power Supply (DCPS). The goal was to understand how each tool works, practice obtaining accurate measurements, and obtain hands-on practice. During the lab, different electronic signals were created and measured using the equipment.
    Additionally, this lab provided instruction on how to use GitHub to write lab reports and the basics for navigating and understanding the GitHub interface.
 
 ## Materials
@@ -123,7 +123,7 @@ circuit values**
 8. Navigate to the Wiki tab and create the lab report on the wiki page.
 9. Reference the [Lab Report Example](https://github.com/cjarro-uky/BAE305-Lab-Template/wiki/Lab-Report-Example) to understand the formatting and expectations for the lab report.
 10. Upload our images to the repository, copy their links, and insert them into the file. Center and resize the images as necessary and make sure to add captions.
-12. Complete all necessary sections of the lab report and discussion questions, then ubmit the link to the lab report page on GitHub via Canvas.
+12. Complete all necessary sections of the lab report and discussion questions, then submit the wiki link to the lab report page on GitHub via Canvas.
 
 ## Test Results
 | Resistance of DMM Cables (Ohms) |
